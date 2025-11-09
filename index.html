@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">>
+    <link rel="stylesheet" href="style.css" />
+    <title>Football Match Predictor</title>
+  </head>
+  <body>
+    <div class="container">
+      <header class="header">
+        <h1>Football Match Predictor</h1>
+        <p>Advanced football scores predictions with detailed match analysis</p>
+      </header>
+
+      <div class="match-container">
+        <div class="team-card">
+          <h3><span class="team-icon"></span>Home Team</h3>
+          <div class="form-group">
+            <label for="home-team" class="form-label">Select Home Team</label>
+            <select id="home-team" class="form-select">
+              <option value="">Choose a team...</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="vs-section">
+          <div class="vs-text">VS</div>
+        </div>
+
+        <div class="team-card">
+          <h3><span class="team-icon"></span>Away Team</h3>
+          <div class="form-group">
+            <label for="away-team" class="form-label">Select Away Team</label>
+            <select id="away-team" class="form-select">
+              <option value="">Choose a team...</option>
+            </select>
+          </div>
+        </div>
+      </div>
+
+      <button id="predict-btn" class="predict-button" disabled>
+        <span class="buttonLabel">Predict Match Result</span>
+      </button>
+
+      <div class="loading" id="loading">
+        <div class="loading-spinner"></div>
+        <span class="loading-text">Analyzing teams and generating prediction...</span>
+      </div>
+
+      <div class="result-container" id="result-container">
+        <div class="prediction-result">
+          <h3>Match Prediction</h3>
+          <div class="score-prediction">
+            <div class="team-score">
+              <div class="team-name" id="home-team-name"></div>
+              <div class="score" id="home-score"></div>
+            </div>
+            <div class="team-score">
+              <div class="team-name" id="away-team-name"></div>
+              <div class="score" id="away-score"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="probability-bars">
+          <div class="probability-item">
+            <div class="probability-label">Home Win</div>
+            <div class="probability-bar">
+              <div class="probability-fill" id="home-win-fill"></div>
+            </div>
+            <div class="probability-percentage" id="home-win-percentage"></div>
+          </div>
+          <div class="probability-item">
+            <div class="probability-label">Draw</div>
+            <div class="probability-bar">
+              <div class="probability-fill" id="draw-fill"></div>
+            </div>
+            <div class="probability-percentage" id="draw-percentage"></div>
+          </div>
+          <div class="probability-item">
+            <div class="probability-label">Away Win</div>
+            <div class="probability-bar">
+              <div class="probability-fill" id="away-win-fill"></div>
+            </div>
+            <div class="probability-percentage" id="away-win-percentage"></div>
+          </div>
+        </div>
+
+        <div class="explanation">
+          <h4>Prediction Analysis</h4>
+          <ul class="explanation-list" id="explanation-list"></ul>
+        </div>
+      </div>
+    </div>
+    <script type="module" src="script.js"></script>
+  </body>
+</html>
