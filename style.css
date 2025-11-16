@@ -61,7 +61,7 @@ body {
 }
 
 .header p {
-  font-size: 1.125rem;
+  font-size: 1.13rem;
   color: var(--text-secondary);
   font-weight: 500;
 }
@@ -131,6 +131,10 @@ body {
   color: var(--text-primary);
   background-color: var(--surface-light);
   transition: all 0.2s ease;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+  overflow: hidden;
 }
 
 .form-select:focus {
@@ -382,6 +386,18 @@ body {
 @keyframes fadeOutText{
   75% { opacity: 1; }
   100% { opacity: 0; }
+}
+
+@media (max-width: 767px) {
+  .header, .match-container, .predict-button, .result-container {
+    animation: none;
+  }
+  .form-select {
+    font-size: 0.95rem;
+  }
+  .team-card:hover {
+   transform: none;
+}
 }
 
 @media (min-width: 768px) {
